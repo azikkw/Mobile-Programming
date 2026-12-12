@@ -274,15 +274,14 @@ Requirements:
 cp .env.example .env
 ```
 
-Edit `.env` and set your own `POSTGRES_PASSWORD` and `JWT_SECRET` (at least 32 characters).
-`.env` is ignored by git, and no secrets are stored in the repository.
+Edit `.env` and set your values.
 
 ```
 docker compose up --build
 ```
 
-* The API is at `http://localhost:8000/api`, and Swagger is at `http://localhost:8000/docs`.
-* `JWT_EXPIRE_MINUTES` (7 days in the example) sets how long a sign-in lasts.
+* The API is at `http://localhost:<APP_PORT>/api`, and Swagger is at `http://localhost:<APP_PORT>/docs`.
+* `JWT_EXPIRE_MINUTES` sets how long a sign-in lasts.
 * The database starts empty. Create an account in the app, add a venue, then organize games.
 
 ### 2. Point the app to the backend
@@ -291,11 +290,11 @@ The address is read from `android/local.properties`. Android Studio creates this
 Add this line:
 
 ```
-pickup.apiBaseUrl=http://10.0.2.2:8000/api/
+pickup.apiBaseUrl=http://10.0.2.2:<APP_PORT>/api/
 ```
 
 * **Emulator:** `10.0.2.2` is the computer that runs the emulator. This is also the default if the line is missing.
-* **Phone on the same Wi-Fi:** use the computer's local address, for example `http://192.168.1.20:8000/api/`.
+* **Phone on the same Wi-Fi:** use the computer's local address, for example `http://192.168.1.20:<APP_PORT>/api/`.
 * The address must end with `/api/`. If you change `API_PORT` in `.env`, change the port here too.
 
 Debug builds may use plain HTTP to reach a local backend. Release builds allow only HTTPS (see `res/xml/network_security_config.xml`).
