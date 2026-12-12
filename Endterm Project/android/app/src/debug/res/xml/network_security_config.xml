@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug builds may use plain HTTP to reach the backend running on the developer's computer
+     (the emulator's 10.0.2.2 or the computer's address in the local network). -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

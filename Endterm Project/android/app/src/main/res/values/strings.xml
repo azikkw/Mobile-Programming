@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PickUp</string>
+    <string name="channel_publishing_name">Game publishing</string>
+    <string name="channel_publishing_description">Tells you when a game you organized offline is published or could not be published</string>
+</resources>

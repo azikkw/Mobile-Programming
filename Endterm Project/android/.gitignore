@@ -1,0 +1,20 @@
+# Gradle and build output
+.gradle/
+.kotlin/
+build/
+/app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local SDK path and the API base URL of this machine
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+.navigation/
+
+# Signing keys
+*.jks
+*.keystore
